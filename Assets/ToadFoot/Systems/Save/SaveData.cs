@@ -1,0 +1,2 @@
+using System; using System.Collections.Generic;
+namespace ToadFoot.Systems.Save { [Serializable] public class SaveData { public int version = 1; public string timestamp; public List<SaveEntry> entries = new(); } [Serializable] public class SaveEntry { public string id; public string json; } [Serializable] public class SaveSlot { public int index; public bool isEmpty = true; public string timestamp; } }

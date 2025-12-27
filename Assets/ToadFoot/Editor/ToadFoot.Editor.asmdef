@@ -1,0 +1,1 @@
+{"name":"ToadFoot.Editor","rootNamespace":"ToadFoot.Editor","references":["ToadFoot.Core","ToadFoot.Content"],"includePlatforms":["Editor"],"excludePlatforms":[]}
